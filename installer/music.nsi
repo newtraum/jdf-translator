@@ -4,7 +4,7 @@ Unicode true
 Name "JDF Translator"
 Caption "JDF TRANSLATOR  /  УSTANOVKA"
 UninstallCaption "JDF TRANSLATOR  /  УDALENИE"
-OutFile "../JDF_Translator_Music_Setup_x64.exe"
+OutFile "../JDF_Translator_Setup_x64.exe"
 InstallDir "$LOCALAPPDATA\Programs\JDF Translator"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma

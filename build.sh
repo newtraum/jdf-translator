@@ -31,4 +31,4 @@ for f in sorted(pathlib.Path("app").rglob("*"),reverse=True):
 PY
 sed -i 's|OutFile "../JDF_|OutFile "JDF_|' music.nsi
 makensis -V2 music.nsi
-cp JDF_Translator_Music_Setup_x64.exe ../../dist/
+cp JDF_Translator_Setup_x64.exe ../../dist/

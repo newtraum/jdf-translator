@@ -1,12 +1,12 @@
 # JDF Translator
 
-[Скачать установщик для Windows x64](https://github.com/newtraum/jdf-translator/releases/download/v1.0.0/JDF_Translator_Music_Setup_x64.exe)
+[Скачать установщик для Windows x64](https://github.com/newtraum/jdf-translator/releases/download/v1.0.0/JDF_Translator_Setup_x64.exe)
 
 ![Макет музыкального установщика](docs/JDF_Music.png)
 
 ## Установка и работа
 
-1. Закрой предыдущую версию. Запусти `JDF_Translator_Music_Setup_x64.exe` из релиза. Python входит в комплект.
+1. Закрой предыдущую версию. Запусти `JDF_Translator_Setup_x64.exe` из релиза. Python входит в комплект.
 2. В установщике играет музыка. «Пaуza» останавливает воспроизведение, «Dalee» переключает трек. При закрытии мастера музыка выключается.
 3. Нажми **F8** или **VКLЮЧИТЬ NАХ**. Повторное нажатие отключает замены.
 4. Чтобы поменять правила, отключи перевод и открой **Redaktor zamen**. Вводи по одной паре на строку, например `в -> v`. Нажми **Пrиmenиtь zamenы**.
@@ -33,7 +33,7 @@ python3 test_app.py
 bash build.sh
 ```
 
-Скрипт загружает Windows-сборку CPython и пакет keyboard, сверяет SHA-256 и создаёт `dist/JDF_Translator_Music_Setup_x64.exe`. Тест использует имитацию клавиатуры и окна. В Windows отдельно проверь установку, переходы между треками, F8, сохранение правил и удаление. Установщик без цифровой подписи.
+Скрипт загружает Windows-сборку CPython и пакет keyboard, сверяет SHA-256 и создаёт `dist/JDF_Translator_Setup_x64.exe`. Тест использует имитацию клавиатуры и окна. В Windows отдельно проверь установку, переходы между треками, F8, сохранение правил и удаление. Установщик без цифровой подписи.
 
 ## Файлы проекта
 

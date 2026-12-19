@@ -2,7 +2,6 @@
 
 [Скачать установщик для Windows x64](https://github.com/newtraum/jdf-translator/releases/download/v1.0.0/JDF_Translator_Music_Setup_x64.exe)
 
-Утилита для Windows 10 и 11 x64.
 ![Макет музыкального установщика](docs/JDF_Music.png)
 
 ## Установка и работа
